@@ -3,12 +3,10 @@
 [![Profile Views](https://komarev.com/ghpvc/?username=jaych415&color=brightgreen&style=flat-square)](https://github.com/jaych415)
 
 ## About Me
-I'm a Computer Science student at UC Merced who loves building fun, useful projects — from Discord bots to camera-based games to recipe finders.
+I'm a Computer Science student at UC Merced who builds fun, useful projects.
 
 - Merced, CA
 - CSE @ UC Merced
-- Currently working on: expanding my web and Python projects
-- MLH Hackathon participant
 
 ---
 
